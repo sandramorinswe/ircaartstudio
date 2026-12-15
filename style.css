@@ -361,3 +361,45 @@ p {
 #toTopBtn:hover {
   background-color: #7c5a44;
 }
+
+.kontakt-container {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 40px;
+
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.text-kolumn {
+    line-height: 1.8;
+}
+
+.bild-kolumn {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.bild-kolumn img {
+    width: 100%;
+    height: auto;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Mobil */
+@media (max-width: 768px) {
+
+    .kontakt-container {
+        grid-template-columns: 1fr;
+    }
+
+    .bild-kolumn {
+        margin-top: 20px;
+    }
+
+}
